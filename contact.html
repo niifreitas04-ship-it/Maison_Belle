@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Contato e formulário de consulta Maison Belle.">
+  <title>Contato | Maison Belle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">Luxe · Élégance · L’art de vivre à la française</div>
+  <header>
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="brand" href="index.html">MAISON BELLE<small>PARIS</small></a>
+      <div class="navlinks">
+        <a href="index.html">Início</a>
+        <a href="collection.html">Coleção</a>
+        <a href="offers.html">Ofertas</a>
+        <a href="about.html">Sobre</a>
+        <a class="active" href="contact.html">Contato</a>
+      </div>
+      <a class="bag" href="#consulta">Consultar Peça</a>
+    </nav>
+  </header>
+
+  <section class="pagehead">
+    <div class="eyebrow">Nous contacter</div>
+    <h1>Estamos à sua disposição</h1>
+    <p>Atendimento Maison Belle: consulte disponibilidade de peças, agende atendimento privado em boutique ou tire dúvidas sobre medidas e entregas.</p>
+  </section>
+
+  <section class="section contact-layout" id="consulta">
+    <div class="contactcard">
+      <div class="eyebrow">Consultation privée</div>
+      <h3>Formulário de Consulta</h3>
+      <p>Preencha os dados abaixo. Uma consultora Maison Belle retornará com todas as informações sobre disponibilidade, numeração e condições de aquisição.</p>
+
+      <form class="consulta-form" action="#enviado" method="get">
+        <div class="form-group">
+          <label for="nome">Nome completo *</label>
+          <input type="text" id="nome" name="nome" placeholder="Ex.: Camille Laurent" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="telefone">Telefone / WhatsApp *</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(85) 98765-4321" required>
+        </div>
+
+        <div class="form-group">
+          <label for="boutique">Boutique de preferência</label>
+          <select id="boutique" name="boutique">
+            <option value="fortaleza">Maison Belle Fortaleza (Brasil)</option>
+            <option value="paris">Maison Belle Paris (França)</option>
+            <option value="milano">Maison Belle Milano (Itália)</option>
+            <option value="moscou">Maison Belle Moscou (Rússia)</option>
+            <option value="online">Atendimento Online / Envio</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="assunto">Motivo da consulta *</label>
+          <select id="assunto" name="assunto" required>
+            <option value="disponibilidade">Disponibilidade e compra de peça</option>
+            <option value="medidas">Tabela de medidas e ajuste sob medida</option>
+            <option value="agendamento">Agendamento na boutique</option>
+            <option value="pedido">Acompanhamento de pedido</option>
+            <option value="outro">Outros assuntos</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="peca">Peça de interesse (opcional)</label>
+          <select id="peca" name="peca">
+            <option value="">Selecione uma peça da coleção...</option>
+            <optgroup label="Vestidos, Casacos &amp; Alfaiataria">
+              <option value="Vestido Etoile">Vestido Étoile — R$ 1.280,00</option>
+              <option value="Manteau Elise">Manteau Élise — R$ 1.890,00</option>
+              <option value="Robe Noire Elegance">Robe Noire Élégance — R$ 1.490,00</option>
+              <option value="Veste Belle Epoque">Veste Belle Époque — R$ 980,00</option>
+              <option value="Trench Camille">Trench Camille — R$ 1.690,00</option>
+              <option value="Robe Soiree Minuit">Robe Soirée Minuit — R$ 1.390,00</option>
+              <option value="Bolero Bordeaux">Bolero Bordeaux — R$ 1.540,00</option>
+              <option value="Tailleur Tweed Royal">Tailleur Tweed Royal — R$ 1.750,00</option>
+              <option value="Robe Ruban Creme">Robe Ruban Crème — R$ 1.190,00</option>
+              <option value="Chemisier Lavalliere">Chemisier Lavallière — R$ 690,00</option>
+              <option value="Gilet Losange Paris">Gilet Losange Paris — R$ 740,00</option>
+              <option value="Jupe Plissee Chocolat">Jupe Plissée Chocolat — R$ 650,00</option>
+            </optgroup>
+            <optgroup label="Bolsas, Calçados &amp; Acessórios">
+              <option value="Sac Amelie">Sac Amélie — R$ 1.590,00</option>
+              <option value="Sac Matelasse Noir">Sac Matelassé Noir — R$ 1.790,00</option>
+              <option value="Sac Atelier">Sac Atelier — R$ 1.390,00</option>
+              <option value="Sac Bourgogne">Sac Bourgogne — R$ 1.650,00</option>
+              <option value="Escarpins Heritage">Escarpins Héritage — R$ 1.190,00</option>
+              <option value="Bottines Lumiere">Bottines Lumière — R$ 1.290,00</option>
+              <option value="Bottes Hautes Ivoire">Bottes Hautes Ivoire — R$ 1.590,00</option>
+              <option value="Escarpins Bicolore">Escarpins Bicolore — R$ 1.150,00</option>
+              <option value="Boucles Perle">Boucles Perle — R$ 490,00</option>
+              <option value="Beret Velours Paris">Béret Velours Paris — R$ 420,00</option>
+              <option value="Lunettes Riviera">Lunettes Riviera — R$ 890,00</option>
+              <option value="Eau de Parfum N1">Eau de Parfum N°1 — R$ 780,00</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="form-group full">
+          <label for="mensagem">Detalhes da sua consulta *</label>
+          <textarea id="mensagem" name="mensagem" placeholder="Informe numeração desejada, cor, data do evento ou dúvidas específicas..." required></textarea>
+        </div>
+
+        <label class="form-check">
+          <input type="checkbox" name="privacidade" required>
+          <span>Concordo em receber o retorno da equipe Maison Belle por e-mail ou WhatsApp referente à minha solicitação.</span>
+        </label>
+
+        <div class="form-group full">
+          <button type="submit" class="btn" style="margin-top:6px; width:100%;">Enviar consulta à Maison</button>
+        </div>
+      </form>
+
+      <div id="enviado" class="form-feedback">
+        <strong>Merci! Sua consulta foi registrada.</strong><br>
+        Nossa equipe de atendimento entrará em contato em breve pelo e-mail ou WhatsApp informado.
+      </div>
+    </div>
+
+    <div class="contact-sidebar">
+      <div class="contactcard">
+        <div class="eyebrow">Service clientèle</div>
+        <h3>Atendimento Direto</h3>
+        <p><b>WhatsApp Concierge</b><br>(85) 98765-4321</p>
+        <p><b>Horário de Atendimento</b><br>Segunda a Sábado, das 09h às 20h</p>
+        <p><b>Redes Sociais</b><br>Instagram · TikTok · Pinterest</p>
+        <a class="btn" href="https://wa.me/5585987654321" target="_blank" rel="noopener">Falar no WhatsApp ↗</a>
+      </div>
+
+      <div class="contactcard">
+        <div class="eyebrow">Visitez-nous</div>
+        <h3>Maison Belle Fortaleza</h3>
+        <p>Avenida Beira-Mar, nº 2500<br>Meireles, Fortaleza – CE<br>CEP 60165-121, Brasil</p>
+        <a class="btn" href="about.html">Ver todas as boutiques</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footgrid">
+      <div>
+        <a class="brand" href="index.html" style="color:#e8ded0">MAISON BELLE<small>PARIS</small></a>
+        <p>Uma maison francesa de moda feminina, criada para celebrar a elegância atemporal, a qualidade e a sofisticação em cada detalhe.</p>
+        <p>Instagram · TikTok · Pinterest · WhatsApp</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <p><a href="collection.html">Coleção</a><br><a href="offers.html">Ofertas especiais</a><br><a href="about.html">Nossa história</a><br><a href="contact.html">Formulário de consulta</a></p>
+      </div>
+      <div>
+        <h3>Maison Belle</h3>
+        <p>Fortaleza · Milano · Moscou · Paris<br>Atendimento: WhatsApp (85) 98765-4321</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 MAISON BELLE PARIS · TODOS OS DIREITOS RESERVADOS</div>
+  </footer>
+</body>
+</html>
